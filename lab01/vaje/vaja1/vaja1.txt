@@ -1,0 +1,26 @@
+Izpišite trenutni imenik in preverite, da ste v lab01:
+pwd
+V mapi lab01 ustvarite mapo vaje in v njej podmapo vaja1:
+mkdir -p vaje/vaja1
+Ustvarite datoteko vaja1.txt:
+touch vaje/vaja1/vaja1.txt
+V datoteko vaja1.txt kopirajte besedilo navodil za vajo.
+Izpišite vsebino datoteke v terminal:
+cat vaje/vaja1/vaja1.txt
+Izpišite vsebino korenskega imenika:
+ls /
+Preverite velikost datoteke vaja1.txt:
+ls -lh vaje/vaja1/vaja1.txt
+Ustvarite datoteko log.txt in vanjo zapišite seznam datotek v imeniku vaja1:
+ls vaje/vaja1 > vaje/vaja1/log.txt
+V isto datoteko dodajte izhod ukaza df -h:
+df -h >> vaje/vaja1/log.txt
+Preverite dosegljivost strežnika vss.scv.si:
+ping -c 5 vss.scv.si
+Če ukaz ping ni na voljo (paket ni nameščen), ga namestite:
+sudo apt update
+sudo apt install iputils-ping
+Zapišite IP naslov strežnika v datoteko vaja1.txt.
+Rezultate konzolnega izpisa shranite v datoteko:
+ime_priimek_vaja1_1.txt
+IP naslov: 152.89.235.50

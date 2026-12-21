@@ -1,0 +1,9 @@
+log.txt
+vaja1.txt
+Filesystem      Size  Used Avail Use% Mounted on
+overlay          32G   12G   19G  39% /
+tmpfs            64M     0   64M   0% /dev
+shm              64M     0   64M   0% /dev/shm
+/dev/root        29G   16G   14G  54% /vscode
+/dev/loop4       32G   12G   19G  39% /workspaces
+/dev/sda1        44G  2.8G   39G   7% /tmp

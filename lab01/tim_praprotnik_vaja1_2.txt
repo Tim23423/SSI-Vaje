@@ -1,0 +1,38 @@
+Script started on 2026-12-21 17:36:11+00:00 [TERM="xterm-256color" TTY="/dev/pts/1" COLUMNS="118" LINES="34"]
+[?2004h[0;32m@Tim23423 [0m➜ [1;34m/workspaces/SSI-Vaje/lab01 [0;36m([1;31mmain[0;36m) [0m$ [7muname -a > system_info.txt[27muname -a > system_info.txt
+[?2004l[?2004h[0;32m@Tim23423 [0m➜ [1;34m/workspaces/SSI-Vaje/lab01 [0;36m([1;31mmain[0;36m) [0m$ [7mdate >> system_info.txt[27mdate >> system_info.txt
+[?2004l[?2004h[0;32m@Tim23423 [0m➜ [1;34m/workspaces/SSI-Vaje/lab01 [0;36m([1;31mmain[0;36m) [0m$ [7mwho >> system_info.txt[27mwho >> system_info.txt
+[?2004l[?2004h[0;32m@Tim23423 [0m➜ [1;34m/workspaces/SSI-Vaje/lab01 [0;36m([1;31mmain[0;36m) [0m$ [7muptime >> system_info.txt[27muptime >> system_info.txt
+[?2004l[?2004h[0;32m@Tim23423 [0m➜ [1;34m/workspaces/SSI-Vaje/lab01 [0;36m([1;31mmain[0;36m) [0m$ [7mcat system_info.txt[27mcat system_info.txt
+[?2004lLinux codespaces-f94fd6 6.8.0-1073-azure #82~22.04.1-Ubuntu SMP Tue Oct 27 22:13:07 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+Mon Dec 21 17:36:33 UTC 2026
+ 17:36:45 up  1:27,  0 user,  load average: 0.11, 0.20, 0.38
+[?2004h[0;32m@Tim23423 [0m➜ [1;34m/workspaces/SSI-Vaje/lab01 [0;36m([1;31mmain[0;36m) [0m$ [7mcat /etc/passwd > user_list.txt[27mcat /etc/passwd > user_list.txt
+[?2004l[?2004h[0;32m@Tim23423 [0m➜ [1;34m/workspaces/SSI-Vaje/lab01 [0;36m([1;31mmain[0;36m) [0m$ [7mcat user_list.txt[27mcat user_list.txt
+[?2004lroot:x:0:0:root:/root:/bin/bash
+daemon:x:1:1:daemon:/usr/sbin:/usr/sbin/nologin
+bin:x:2:2:bin:/bin:/usr/sbin/nologin
+sys:x:3:3:sys:/dev:/usr/sbin/nologin
+sync:x:4:65534:sync:/bin:/bin/sync
+games:x:5:60:games:/usr/games:/usr/sbin/nologin
+man:x:6:12:man:/var/cache/man:/usr/sbin/nologin
+lp:x:7:7:lp:/var/spool/lpd:/usr/sbin/nologin
+mail:x:8:8:mail:/var/mail:/usr/sbin/nologin
+news:x:9:9:news:/var/spool/news:/usr/sbin/nologin
+uucp:x:10:10:uucp:/var/spool/uucp:/usr/sbin/nologin
+proxy:x:13:13:proxy:/bin:/usr/sbin/nologin
+www-data:x:33:33:www-data:/var/www:/usr/sbin/nologin
+backup:x:34:34:backup:/var/backups:/usr/sbin/nologin
+list:x:38:38:Mailing List Manager:/var/list:/usr/sbin/nologin
+irc:x:39:39:ircd:/run/ircd:/usr/sbin/nologin
+_apt:x:42:65534::/nonexistent:/usr/sbin/nologin
+nobody:x:65534:65534:nobody:/nonexistent:/usr/sbin/nologin
+systemd-network:x:998:998:systemd Network Management:/:/usr/sbin/nologin
+messagebus:x:100:101::/nonexistent:/usr/sbin/nologin
+polkitd:x:997:997:User for polkitd:/:/usr/sbin/nologin
+codespace:x:1000:1000::/home/codespace:/bin/bash
+sshd:x:101:65534::/run/sshd:/usr/sbin/nologin
+[?2004h[0;32m@Tim23423 [0m➜ [1;34m/workspaces/SSI-Vaje/lab01 [0;36m([1;31mmain[0;36m) [0m$ [7mexit[27mexit
+[?2004lexit
+
+Script done on 2026-12-21 17:37:14+00:00 [COMMAND_EXIT_CODE="0"]
