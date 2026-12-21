@@ -1,0 +1,117 @@
+Script started on 2026-12-21 18:13:56+00:00 [TERM="xterm-256color" TTY="/dev/pts/1" COLUMNS="118" LINES="35"]
+[?2004h[0;32m@Tim23423 [0m➜ [1;34m/workspaces/SSI-Vaje/lab02 [0;36m([1;31mmain[0;36m) [0m$ [7mtouch test.txt[27mtouch test.txt
+[?2004l[?2004h[0;32m@Tim23423 [0m➜ [1;34m/workspaces/SSI-Vaje/lab02 [0;36m([1;31mmain[0;36m) [0m$ [7mls -l test.txt[27mls -l test.txt
+[?2004l-rw-rw-rw- 1 codespace codespace 0 Dec 21 18:14 test.txt
+[?2004h[0;32m@Tim23423 [0m➜ [1;34m/workspaces/SSI-Vaje/lab02 [0;36m([1;31mmain[0;36m) [0m$ [7mchmod a-w test.txt[27mchmod a-w test.txt
+[?2004l[?2004h[0;32m@Tim23423 [0m➜ [1;34m/workspaces/SSI-Vaje/lab02 [0;36m([1;31mmain[0;36m) [0m$ [7mls -l test.txt[27mls -l test.txt
+[?2004l-r--r--r-- 1 codespace codespace 0 Dec 21 18:14 test.txt
+[?2004h[0;32m@Tim23423 [0m➜ [1;34m/workspaces/SSI-Vaje/lab02 [0;36m([1;31mmain[0;36m) [0m$ [7mchmod 700 test.txt[27mchmod 700 test.txt
+[?2004l[?2004h[0;32m@Tim23423 [0m➜ [1;34m/workspaces/SSI-Vaje/lab02 [0;36m([1;31mmain[0;36m) [0m$ [7mls -l test.txt[27mls -l test.txt
+[?2004l-rwx------ 1 codespace codespace 0 Dec 21 18:14 [0m[01;32mtest.txt[0m
+[?2004h[0;32m@Tim23423 [0m➜ [1;34m/workspaces/SSI-Vaje/lab02 [0;36m([1;31mmain[0;36m) [0m$ [7mmkdir my_folder[27mmkdir my_folder
+[?2004l[?2004h[0;32m@Tim23423 [0m➜ [1;34m/workspaces/SSI-Vaje/lab02 [0;36m([1;31mmain[0;36m) [0m$ [7mchmod u=rw,g=rx,o= my_folder[27mchmod u=rw,g=rx,o= my_folder
+[?2004l[?2004h[0;32m@Tim23423 [0m➜ [1;34m/workspaces/SSI-Vaje/lab02 [0;36m([1;31mmain[0;36m) [0m$ [7mls -ld my_folder[27mls -ld my_folder
+[?2004ldrw-r-x---+ 2 codespace codespace 4096 Dec 21 18:15 [0m[01;34mmy_folder[0m
+[?2004h[0;32m@Tim23423 [0m➜ [1;34m/workspaces/SSI-Vaje/lab02 [0;36m([1;31mmain[0;36m) [0m$ [7mmkdir project[27mmkdir project
+[?2004l[?2004h[0;32m@Tim23423 [0m➜ [1;34m/workspaces/SSI-Vaje/lab02 [0;36m([1;31mmain[0;36m) [0m$ [7mtouch project/file1.txt project/file2.txt[27mtouch project/file1.txt project/file2.txt
+[?2004l[?2004h[0;32m@Tim23423 [0m➜ [1;34m/workspaces/SSI-Vaje/lab02 [0;36m([1;31mmain[0;36m) [0m$ [7mchmod -R 666 project[27mchmod -R 666 project
+[?2004lchmod: cannot access 'project/file2.txt': Permission denied
+chmod: cannot access 'project/file1.txt': Permission denied
+[?2004h[0;32m@Tim23423 [1;31m➜ [1;34m/workspaces/SSI-Vaje/lab02 [0;36m([1;31mmain[0;36m) [0m$ [7mls -ld project[27mls -ld project
+[?2004ldrw-rw-rw-+ 2 codespace codespace 4096 Dec 21 18:15 [0m[34;42mproject[0m
+[?2004h[0;32m@Tim23423 [0m➜ [1;34m/workspaces/SSI-Vaje/lab02 [0;36m([1;31mmain[0;36m) [0m$ [7mchmod u+x project my_folder[27mchmod u+x project my_folder
+[?2004l[?2004h[0;32m@Tim23423 [0m➜ [1;34m/workspaces/SSI-Vaje/lab02 [0;36m([1;31mmain[0;36m) [0m$ [7mmkdir archive_test[27mmkdir archive_test
+[?2004l[?2004h[0;32m@Tim23423 [0m➜ [1;34m/workspaces/SSI-Vaje/lab02 [0;36m([1;31mmain[0;36m) [0m$ [7mtouch archive_test/file1.txt archive_test/file2.txt archive_test/file3[27m[7m.[27m[7mtxt[27m[A[0;32m@Tim23423 [0m➜ [1;34m/workspaces/SSI-Vaje/lab02 [0;36m([1;31mmain[0;36m) [0m$ touch archive_test/file1.txt archive_test/file2.txt archive_test/file3.txt
+[?2004l[?2004h[0;32m@Tim23423 [0m➜ [1;34m/workspaces/SSI-Vaje/lab02 [0;36m([1;31mmain[0;36m) [0m$ [7mzip -r archive.zip archive_test[27mzip -r archive.zip archive_test
+[?2004l  adding: archive_test/ (stored 0%)
+  adding: archive_test/file2.txt (stored 0%)
+  adding: archive_test/file3.txt (stored 0%)
+  adding: archive_test/file1.txt (stored 0%)
+[?2004h[0;32m@Tim23423 [0m➜ [1;34m/workspaces/SSI-Vaje/lab02 [0;36m([1;31mmain[0;36m) [0m$ [7munzip -l archive.zip[27munzip -l archive.zip
+[?2004lArchive:  archive.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+        0  2026-12-21 18:17   archive_test/
+        0  2026-12-21 18:17   archive_test/file2.txt
+        0  2026-12-21 18:17   archive_test/file3.txt
+        0  2026-12-21 18:17   archive_test/file1.txt
+---------                     -------
+        0                     4 files
+[?2004h[0;32m@Tim23423 [0m➜ [1;34m/workspaces/SSI-Vaje/lab02 [0;36m([1;31mmain[0;36m) [0m$ [7munzip archive.zip -d extracted_archive[27munzip archive.zip -d extracted_archive
+[?2004lArchive:  archive.zip
+   creating: extracted_archive/archive_test/
+ extracting: extracted_archive/archive_test/file2.txt  
+ extracting: extracted_archive/archive_test/file3.txt  
+ extracting: extracted_archive/archive_test/file1.txt  
+[?2004h[0;32m@Tim23423 [0m➜ [1;34m/workspaces/SSI-Vaje/lab02 [0;36m([1;31mmain[0;36m) [0m$ [7mls -R extracted_archive[27mls -R extracted_archive
+[?2004lextracted_archive:
+[0m[34;42marchive_test[0m
+
+extracted_archive/archive_test:
+file1.txt  file2.txt  file3.txt
+[?2004h[0;32m@Tim23423 [0m➜ [1;34m/workspaces/SSI-Vaje/lab02 [0;36m([1;31mmain[0;36m) [0m$ [7mmkdir tar_test[27mmkdir tar_test
+[?2004l[?2004h[0;32m@Tim23423 [0m➜ [1;34m/workspaces/SSI-Vaje/lab02 [0;36m([1;31mmain[0;36m) [0m$ [7mtouch tar_test/file1.txt tar_test/file2.txt[27mtouch tar_test/file1.txt tar_test/file2.txt
+[?2004l[?2004h[0;32m@Tim23423 [0m➜ [1;34m/workspaces/SSI-Vaje/lab02 [0;36m([1;31mmain[0;36m) [0m$ [7mtar -cvf archive.tar tar_test[27mtar -cvf archive.tar tar_test
+[?2004ltar_test/
+tar_test/file2.txt
+tar_test/file1.txt
+[?2004h[0;32m@Tim23423 [0m➜ [1;34m/workspaces/SSI-Vaje/lab02 [0;36m([1;31mmain[0;36m) [0m$ [7mtar -tf archive.tar[27mtar -tf archive.tar
+[?2004ltar_test/
+tar_test/file2.txt
+tar_test/file1.txt
+[?2004h[0;32m@Tim23423 [0m➜ [1;34m/workspaces/SSI-Vaje/lab02 [0;36m([1;31mmain[0;36m) [0m$ [7mls -l long_text.txt[27mls -l long_text.txt
+[?2004lls: cannot access 'long_text.txt': No such file or directory
+[?2004h[0;32m@Tim23423 [1;31m➜ [1;34m/workspaces/SSI-Vaje/lab02 [0;36m([1;31mmain[0;36m) [0m$ [7mseq 1 100 > long_text.txt[27mseq 1 100 > long_text.txt
+[?2004l[?2004h[0;32m@Tim23423 [0m➜ [1;34m/workspaces/SSI-Vaje/lab02 [0;36m([1;31mmain[0;36m) [0m$ [7mhead long_text.txt[27mhead long_text.txt
+[?2004l1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+[?2004h[0;32m@Tim23423 [0m➜ [1;34m/workspaces/SSI-Vaje/lab02 [0;36m([1;31mmain[0;36m) [0m$ [7mhead -n 20 long_text.txt[27mhead -n 20 long_text.txt
+[?2004l1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+[?2004h[0;32m@Tim23423 [0m➜ [1;34m/workspaces/SSI-Vaje/lab02 [0;36m([1;31mmain[0;36m) [0m$ [7mtail long_text.txt[27mtail long_text.txt
+[?2004l91
+92
+93
+94
+95
+96
+97
+98
+99
+100
+[?2004h[0;32m@Tim23423 [0m➜ [1;34m/workspaces/SSI-Vaje/lab02 [0;36m([1;31mmain[0;36m) [0m$ [7mtail -n 5 long_text.txt[27mtail -n 5 long_text.txt
+[?2004l96
+97
+98
+99
+100
+[?2004h[0;32m@Tim23423 [0m➜ [1;34m/workspaces/SSI-Vaje/lab02 [0;36m([1;31mmain[0;36m) [0m$ [7mexit[27mexit
+[?2004lexit
+
+Script done on 2026-12-21 18:19:09+00:00 [COMMAND_EXIT_CODE="0"]
